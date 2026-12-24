@@ -1,234 +1,159 @@
-# 🎮 Arcade Game (C Language)
+# 💻 C Programming Projects
 
-A console-based arcade gaming project developed using C programming. This project brings together four different mini-games in one interactive application, featuring an interactive menu, keyboard navigation, colorful console interface, sound effects, and individual game logic.
+A collection of two independent C programming projects demonstrating problem-solving, logical thinking, algorithms, data structures, and Windows-based application development.
 
-The project is a collaborative effort between two college students, with core gameplay logic developed by me, UI and presentation support from my friend, and AI assistance used to enhance and refine the overall implementation.
+This repository includes an interactive Arcade Game and a Huffman Coding-based File & Text Compression Tool, developed collaboratively with a college friend using our own logic and AI assistance.
 
-**Project Status:** Work in Progress 🚧
+## 📂 Projects Overview
 
----
-
-## 🎯 About the Project
-
-The Arcade Game is a Windows-based console application designed to provide multiple mini-games through a single platform. Instead of running separate programs for each game, users can select and play different games from one main menu.
-
-The project focuses on applying fundamental C programming concepts such as functions, loops, conditional statements, arrays, strings, random number generation, input validation, and game logic.
-
-It also uses Windows Console API features to create a more interactive gaming experience.
-
----
-
-## 🕹️ Games Included
-
-The application currently contains four mini-games:
-
-### 1. Guess the Number
-- The computer randomly generates a number between 1 and 100.
-- The player has to guess the correct number.
-- The game provides hints such as **TOO HIGH** or **TOO LOW**.
-- Input validation prevents invalid entries.
-- The game continues until the correct number is guessed.
-
-### 2. Rock Paper Scissors
-- The player chooses between Rock, Paper, and Scissors.
-- The computer randomly selects its choice.
-- The program compares both choices to determine the result.
-- Displays whether the player wins, loses, or draws.
-
-### 3. Tic Tac Toe
-- A classic 3×3 Tic Tac Toe game.
-- The player uses **X**, while the computer uses **O**.
-- Arrow keys are used to navigate through the board.
-- Pressing ENTER places the player's symbol in the selected cell.
-- The computer automatically selects an available position.
-- The program checks rows, columns, and diagonals to identify the winner.
-- Detects draw situations when the board is full.
-
-### 4. Code Breaker
-- A number-based code-cracking game.
-- The computer generates a secret code containing four unique digits (0–9).
-- The player gets five chances to crack the code.
-- The game provides color-based feedback after every guess.
-
-**Feedback System:**
-
-| Color | Meaning |
+| Project | Description |
 |---|---|
-| 🟢 GREEN | Correct digit in the correct position |
-| 🟡 YELLOW | Correct digit in the wrong position |
-| 🔴 RED | Digit is not in the code or has already been counted |
-
-The objective is to identify all four digits in their correct positions before running out of lives.
+| 🎮 Arcade Game | Four interactive mini-games integrated into one application. |
+| 📦 Huffman Compressor | A file and text compression tool using the Huffman Coding algorithm. |
 
 ---
 
-## ✨ Key Features
+# 🎮 1. Arcade Game
 
-- Four different games integrated into one application.
-- Interactive main menu with arrow-key navigation.
-- Player name input and personalized welcome screen.
-- Colorful Windows console interface.
-- Keyboard-based navigation and selection.
-- Sound effects using Windows Beep functionality.
-- Random number and computer choice generation.
-- Input validation to handle incorrect entries.
-- Individual replay options for each game.
-- Organized code using separate functions for different operations.
-- Loading screen and custom game result messages.
-- Option to return to the main menu or exit the application.
+A Windows-based console gaming application featuring four mini-games with an interactive menu, keyboard navigation, colorful interface, and sound effects.
+
+### 🕹️ Games Included
+
+- **Guess the Number:** Guess a randomly generated number between 1 and 100 with HIGH/LOW hints.
+- **Rock Paper Scissors:** Play against the computer with randomly generated choices.
+- **Tic Tac Toe:** A 3×3 game featuring player vs computer, keyboard navigation, and winner detection.
+- **Code Breaker:** Crack a secret four-digit code within five attempts using color-based hints.
+
+### ✨ Key Features
+- Interactive menu and player name input.
+- Arrow-key navigation and ENTER selection.
+- Colorful console interface and sound effects.
+- Input validation and replay functionality.
+- Random number generation and game result detection.
+
+### 🧠 Core Concepts
+Functions, loops, conditional statements, arrays, 2D arrays, pointers, strings, random number generation, and input validation.
 
 ---
 
-## 🛠️ Technologies Used
+# 📦 2. Huffman File & Text Compressor
+
+A Windows desktop application built using the **Huffman Coding Algorithm** to compress files and text and restore them to their original content.
+
+### ⚙️ How It Works
+
+1. **Frequency Counting:** Calculates how frequently each byte occurs.
+2. **Min Heap:** Selects the least frequent nodes efficiently.
+3. **Huffman Tree:** Builds a binary tree based on character frequencies.
+4. **Code Generation:** Assigns variable-length binary codes to symbols.
+5. **Compression:** Encodes the original data and saves it in a custom `.huf` format.
+6. **Decompression:** Reconstructs the Huffman tree and restores the original data.
+
+### ✨ Key Features
+- File compression and restoration.
+- Built-in text compression.
+- Custom `.huf` file format.
+- Graphical user interface using Windows API.
+- Drag-and-drop file support.
+- Huffman binary code visualization.
+- CRC-32 checksum for data integrity.
+- File validation and corruption detection.
+- Compression results and file size information.
+
+### 🧠 Core Concepts
+Huffman Coding, Binary Trees, Min Heap, Priority Queue, Dynamic Memory Allocation, Bitwise Operations, File Handling, Binary Data Processing, and CRC-32.
+
+---
+
+# 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| C Programming | Core programming language |
-| Standard C Libraries | Input/output, strings, random numbers, and validation |
-| Windows API | Console colors, cursor positioning, screen management, and sound |
-| `conio.h` | Keyboard input handling using `_getch()` |
-| `windows.h` | Windows-specific console functionality |
+| C Programming | Core development |
+| Standard C Libraries | Memory, strings, input/output |
+| Windows API (Win32) | GUI and console functionality |
+| GCC / MinGW | Compilation |
+| Data Structures & Algorithms | Game logic and compression engine |
+
+**Platform:** Windows
 
 ---
 
-## 🧠 Technical Concepts Implemented
+# 📁 Repository Structure
 
-This project demonstrates the practical use of several programming concepts:
-
-- **Functions:** Dividing the program into smaller, reusable functions.
-- **Conditional Statements:** Implementing game rules and result checking.
-- **Loops:** Managing gameplay, repeated inputs, menus, and replay functionality.
-- **Arrays:** Managing the Tic Tac Toe board and secret code digits.
-- **Strings:** Handling player names and user inputs.
-- **Random Number Generation:** Creating unpredictable game situations using `rand()` and `srand()`.
-- **Input Validation:** Checking user input before processing it.
-- **Pointer Usage:** Passing and updating values through function arguments.
-- **2D Arrays:** Managing the Tic Tac Toe game board.
-- **Windows Console Functions:** Controlling the console interface, colors, cursor, and sound.
-
----
-
-## ⚙️ How the Program Works
-
-The application follows a simple gameplay flow:
-
-1. **Program Initialization:** Initializes random number generation and prepares the Windows console.
-2. **Loading Screen:** Displays a loading animation with sound effects.
-3. **Welcome Screen:** Asks the player to enter their name.
-4. **Main Menu:** Displays all four games along with an exit option.
-5. **Game Selection:** The player navigates through the menu using arrow keys and selects a game using ENTER.
-6. **Gameplay:** The selected game executes its own logic and displays the result.
-7. **Replay Menu:** The player can either replay the current game or return to the main menu.
-8. **Exit:** Restores the original console color settings and terminates the application.
-
----
-
-## 🎮 Controls
-
-| Key | Action |
-|---|---|
-| ↑ Up Arrow | Move selection upward |
-| ↓ Down Arrow | Move selection downward |
-| ← Left Arrow | Move selection left |
-| → Right Arrow | Move selection right |
-| ENTER | Select an option / Confirm a move |
-
-Keyboard navigation is used in the main menu, replay menu, and Tic Tac Toe game.
-
----
-
-## 💻 Installation & Execution
-
-### Requirements
-- Windows Operating System
-- GCC Compiler (MinGW) or another compatible C compiler.
-- Windows Terminal or Command Prompt.
-
-### Steps to Run
-
-**1. Clone the Repository**
-
-```bash
-git clone <your-repository-link>
+```text
+C-Programming-Projects/
+│
+├── arcade_game.c       # Arcade Game
+├── test.c              # Huffman Compressor
+└── README.md           # Project Documentation
 ```
 
-**2. Open the Project Folder**
+---
 
-```bash
-cd <repository-folder>
-```
+# 🚀 How to Run
 
-**3. Compile the Program**
+**Requirements:** Windows OS and GCC (MinGW) compiler.
 
-Using GCC:
+### Arcade Game
 
 ```bash
 gcc arcade_game.c -o ArcadeGame.exe
 ```
 
-**4. Execute the Game**
+Run:
 
 ```bash
 .\ArcadeGame.exe
 ```
 
-You can also compile and run the source file using an IDE that supports C programming on Windows.
+### Huffman File Compressor
+
+```bash
+gcc test.c -o HuffmanCompressor.exe -mwindows -lcomdlg32 -lshell32 -lgdi32 -luser32
+```
+
+Run:
+
+```bash
+.\HuffmanCompressor.exe
+```
 
 ---
 
-## 👨‍💻 Development & Contributions
+# 👨‍💻 Contributions & Development
 
-This project was developed collaboratively by two college students as a practical application of C programming concepts.
+These projects were developed collaboratively by two college students.
 
-### My Contribution
-- Designed and implemented the core gameplay logic.
-- Developed the logic for all four mini-games.
-- Implemented random number generation and game result calculations.
-- Worked on input validation and gameplay flow.
-- Implemented winner detection and game conditions.
-- Structured the program using reusable functions.
-- Worked on integrating all games into a single application.
+**My Contributions:**
+- Primarily designed and implemented the core logic of both applications.
+- Developed all four Arcade Game mini-games and their gameplay mechanisms.
+- Implemented the Huffman compression and decompression engine.
+- Worked on algorithms, data structures, file handling, and validation.
 
-### Collaborator's Contribution
-- Helped with the console UI and visual presentation.
-- Contributed to improving the menu layout and overall interface.
-- Assisted in making the application more interactive and user-friendly.
+**Collaborator's Contributions:**
+- Assisted with UI development and visual presentation.
+- Helped improve application interfaces and user experience.
+- Collaborated throughout the development process.
 
-### AI Assistance
-AI tools were used as development assistance to enhance and refine the implementation, improve parts of the code, and support the overall development process.
+**AI Assistance:**
 
-The core gameplay logic and programming implementation were primarily developed by me, with collaborative UI support from my friend.
+AI tools were used in both projects to enhance code implementation, refine UI elements, improve functionality, and assist with debugging and development.
 
 ---
 
-## 🚧 Current Limitations & Future Improvements
+# 🔮 Future Improvements
 
-This project is still a work in progress. Some features and improvements that can be considered for future versions include:
-
-- Adding difficulty levels to individual games.
-- Implementing an intelligent computer opponent in Tic Tac Toe.
-- Adding a score and high-score tracking system.
-- Improving the overall gaming interface.
-- Adding more mini-games to the collection.
-- Introducing a player statistics system.
-- Improving portability beyond the Windows console environment.
+- More arcade games and difficulty levels.
+- Intelligent Tic Tac Toe opponent and score tracking.
+- Improved compression interface and statistics.
+- Additional file compression options.
+- Further performance and usability improvements.
 
 ---
 
-## 📌 Project Information
+# 📌 Project Status
 
-**Project Type:** Console-Based Arcade Game  
-**Programming Language:** C  
-**Platform:** Windows  
-**Development:** Collaborative College Project  
-**Status:** Work in Progress
+Both projects are functional in their current implementations and are still open to improvements and new features.
 
----
-
-## 🙌 Acknowledgement
-
-This project represents our practical learning experience in C programming, problem-solving, and collaborative development.
-
-Special thanks to my college friend for contributing to the UI and presentation, and AI tools for assisting us in enhancing and refining the project.
-
-**Built with C, logic, teamwork, and continuous learning.** 🚀
+**Built with C, logical thinking, teamwork, and continuous learning.** 🚀
